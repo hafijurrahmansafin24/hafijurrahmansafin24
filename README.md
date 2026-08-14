@@ -1,7 +1,7 @@
 ## Hi there 👋, I'm Hafijur Rahman Safin
 ### Front-end Web Developer | Web Designer
 
-💻 CSE Student @Green University of Bangladesh (GUB) 🌐 Front-End Developer passionate about crafting clean, responsive, and user-friendly web interfaces.
+💻 CSE Student @University of Information Technology and Sciences (UITS) 🌐 Front-End Developer passionate about crafting clean, responsive and user-friendly web interfaces.
 
 🔧 Tech Stack:
 
@@ -14,7 +14,7 @@ Tools & Platforms: Git, GitHub, VS Code, Figma
 🚀 What I Do:
 
 Build interactive, visually appealing websites
-Focus on accessibility, performance, and responsive design
+Focus on accessibility, performance and responsive design
 Continuously learn and experiment with new web technologies.
 
 📌 Current Goals:
@@ -29,7 +29,7 @@ Skills: C / HTML / CSS / JavaScript
 - 🌱 I’m currently learning "JavaScript" and "C" Programming. 
 - 👯 I’m looking to collaborate on GitHub.
 - 🤔 I’m looking for help with Improving my coding logic and debugging skills. 
-- 💬 Ask me about Web DevelWeb development, HTML, CSS, or beginner-friendly coding tips.opment.
+- 💬 Ask me about Web DevelWeb development, HTML, CSS or beginner-friendly coding tips.opment.
 - 📫 How to reach me: jubayersafin4@gmail.com | https://www.linkedin.com/in/hafijur-rahman-safin 
 - 😄 Pronouns: He/Him 
 - ⚡ Fun fact: I love solving coding challenges and creating fun projects in my free time! 
