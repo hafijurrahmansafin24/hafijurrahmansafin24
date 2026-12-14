@@ -1,29 +1,29 @@
 ## Hi there 👋, I'm Hafijur Rahman Safin
 ### Front-end Web Developer | Web Designer
 
-💻 CSE Student @University of Information Technology and Sciences (UITS) 🌐 Front-End Developer passionate about crafting clean, responsive and user-friendly web interfaces.
+💻 CSE Student @𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 𝗼𝗳 𝗜𝗻𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆 𝗮𝗻𝗱 𝗦𝗰𝗶𝗲𝗻𝗰𝗲𝘀 (𝗨𝗜𝗧𝗦) 🌐 Front-End Developer passionate about crafting clean, responsive and user-friendly web interfaces.
 
-🔧 Tech Stack:
+🔧 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸:
 
-Languages: C, HTML, CSS, JavaScript
+𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀: C, HTML, CSS, JavaScript
 
-Frameworks & Libraries: React.js, Bootstrap, Tailwind CSS
+𝗙𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸𝘀 & 𝗟𝗶𝗯𝗿𝗮𝗿𝗶𝗲𝘀: React.js, Bootstrap, Tailwind CSS
 
-Tools & Platforms: Git, GitHub, VS Code, Figma
+𝗧𝗼𝗼𝗹𝘀 & 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺𝘀: Git, GitHub, VS Code, Figma
 
-🚀 What I Do:
+🚀 𝗪𝗵𝗮𝘁 𝗜 𝗗𝗼:
 
 Build interactive, visually appealing websites
 Focus on accessibility, performance and responsive design
 Continuously learn and experiment with new web technologies.
 
-📌 Current Goals:
+📌 𝗖𝘂𝗿𝗿𝗲𝗻𝘁 𝗚𝗼𝗮𝗹𝘀:
 
 Strengthen my JavaScript & React skills
 Explore back-end development to become full-stack
 Contribute to open-source projects.
 
-Skills: C / HTML / CSS / JavaScript
+𝗦𝗸𝗶𝗹𝗹𝘀: C / HTML / CSS / JavaScript
 
 - 🔭 I’m currently working on My personal portfolio website. 
 - 🌱 I’m currently learning "JavaScript" and "C" Programming. 
